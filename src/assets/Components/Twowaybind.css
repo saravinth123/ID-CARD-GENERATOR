@@ -1,0 +1,74 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body { background: #8a8a8a; color: white; font-family: sans-serif; }
+
+.page { padding: 40px 60px; }
+
+.title { font-size: 2.5rem; font-weight: 800; margin-bottom: 30px; }
+
+.layout { display: flex; gap: 80px; align-items: flex-start; }
+
+.form-section { display: flex; flex-direction: column; gap: 12px; min-width: 500px; }
+
+.field { display: flex; align-items: center; gap: 16px; }
+
+.field label { width: 140px; font-size: 1rem; }
+
+.field input[type="text"],
+.field input:not([type="file"]) {
+  flex: 1; padding: 6px 10px; border: none; border-radius: 4px;
+  font-size: 1rem; background: white; color: #333;
+}
+
+.field input[type="file"] { color: white; }
+
+.reset-btn {
+  margin-top: 10px; padding: 12px; font-size: 1rem;
+  background: white; border: 2px solid #3a5bd9; border-radius: 6px;
+  cursor: pointer; width: 100%;
+}
+
+.reset-btn:hover { background: #f0f0f0; }
+
+.id-card {
+  width: 320px; border-radius: 12px; overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+.card-header {
+  background: #0d1f4c; color: white; text-align: center;
+  padding: 24px 16px 20px;
+}
+
+.card-photo {
+  width: 70px; height: 70px; border-radius: 50%;
+  object-fit: cover; margin-bottom: 10px; border: 2px solid white;
+}
+
+.card-header h2 {
+  font-size: 1.4rem; font-weight: 700;
+  color: white;
+  -webkit-text-stroke: 1.5px #c9a227;
+  paint-order: stroke fill;
+}
+
+.card-header p  { font-size: 0.9rem; margin-top: 4px; opacity: 0.85; }
+
+.card-body {
+  background: #f5f5f5; color: #222; padding: 24px 28px;
+  display: flex; flex-direction: column; gap: 16px;
+}
+
+.card-body p { font-size: 0.95rem; }
+
+.card-actions { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+
+.save-btn {
+  width: 100%; padding: 10px; font-size: 1rem; font-weight: 600;
+  background: #0d1f4c; color: white; border: none; border-radius: 6px;
+  cursor: pointer;
+}
+
+.save-btn:hover { background: #1a3270; }
+
+.card-footer { background: #c9a227; height: 18px; }
