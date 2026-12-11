@@ -1,5 +1,5 @@
 import { forwardRef } from "react";
-
+// ID CARD GENERATOR FORM
 const Idcom = forwardRef(function Idcom({ data }, ref) {
   return (
     <div className="id-card" ref={ref}>
